@@ -1,0 +1,1 @@
+Created a basic intro for the story. def was used.
