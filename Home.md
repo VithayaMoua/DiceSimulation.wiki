@@ -1,2 +1,1 @@
-Welcome to the AdventureStory wiki!
-Adventure story involving a user being transported to a different reality. The user will adventure their way back home by choosing given options. Depending on the choice the user chooses, it can either lead the user to being trapped in the new world or being able to go home. 
+Welcome to the DiceSimulation wiki!
