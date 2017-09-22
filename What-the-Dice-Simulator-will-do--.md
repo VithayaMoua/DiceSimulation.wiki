@@ -1,0 +1,1 @@
+When you press ENTER, a random number will be generated and rolled. The number range from 1-6 like a normal dice. If you wish to quit, you type Q to quit and a message will appear, thanking you for playing. Rolling False/True will be stored as a variable, the same goes for the sides. 
